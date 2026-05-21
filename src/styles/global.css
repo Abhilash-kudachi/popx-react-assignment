@@ -1,0 +1,222 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f7f8f9;
+  display: flex;
+  justify-content: center;
+}
+
+/* Main Mobile Container */
+
+.container {
+  width: 100%;
+  max-width: 375px;
+  min-height: 100vh;
+  background: #f7f8f9;
+  padding: 20px;
+}
+
+/* Landing Page */
+
+.bottomContent {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 90vh;
+}
+
+.bottomContent h1 {
+  font-size: 28px;
+  color: #1d2226;
+  margin-bottom: 10px;
+}
+
+.bottomContent p {
+  color: #6c757d;
+  line-height: 26px;
+  margin-bottom: 25px;
+  font-size: 18px;
+}
+
+/* Buttons */
+
+.btn {
+  width: 100%;
+  border: none;
+  padding: 14px;
+  margin-top: 12px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Form Pages */
+
+.formContainer {
+  width: 100%;
+  padding-top: 30px;
+  padding-bottom: 40px;
+}
+
+.formContainer h1 {
+  font-size: 30px;
+  margin-bottom: 15px;
+  color: #1d2226;
+}
+
+.formContainer p {
+  color: #6c757d;
+  line-height: 24px;
+  margin-bottom: 25px;
+  font-size: 18px;
+}
+
+/* Input Fields */
+
+.inputContainer {
+  margin-bottom: 22px;
+  width: 100%;
+}
+
+.inputContainer label {
+  display: block;
+  margin-bottom: 7px;
+  color: #6c25ff;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.inputContainer input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #d9d9d9;
+  border-radius: 8px;
+  outline: none;
+  font-size: 15px;
+  background: #fff;
+}
+
+.inputContainer input:focus {
+  border-color: #6c25ff;
+}
+
+/* Radio */
+
+.radioContainer {
+  margin-top: 10px;
+}
+
+.radioContainer p {
+  margin-bottom: 10px;
+  font-size: 15px;
+  color: #1d2226;
+}
+
+.radioGroup {
+  display: flex;
+  gap: 20px;
+}
+
+.radioGroup label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* Signup Button */
+
+.signupBtn {
+  margin-top: 30px;
+  width: 100%;
+}
+
+/* Profile */
+
+.profilePage {
+  background: #fff;
+  min-height: 100vh;
+}
+
+.header {
+  padding: 20px;
+  border-bottom: 1px solid #eee;
+}
+
+.header h3 {
+  font-size: 18px;
+  color: #1d2226;
+}
+
+.profileContent {
+  padding: 20px;
+}
+
+.profileTop {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.imageContainer {
+  position: relative;
+}
+
+.imageContainer img {
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.cameraIcon {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #6c25ff;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 12px;
+}
+
+.profileTop h4 {
+  font-size: 17px;
+  margin-bottom: 5px;
+}
+
+.profileTop p {
+  font-size: 14px;
+  color: #555;
+}
+
+.description {
+  margin-top: 20px;
+  color: #555;
+  line-height: 24px;
+  font-size: 14px;
+  border-bottom: 1px dashed #ccc;
+  padding-bottom: 25px;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 480px) {
+  .container {
+    max-width: 100%;
+  }
+
+  .bottomContent h1,
+  .formContainer h1 {
+    font-size: 26px;
+  }
+}
